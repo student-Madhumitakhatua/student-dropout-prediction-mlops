@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.local
+
+# Logs & runtime state
+logs/*.log
+logs/*.jsonl
+
+# MLflow local artifacts (keep schema/metadata tracked selectively)
+mlruns/
+mlartifacts/
+
+# DVC cache
+.dvc/cache/
+.dvc/tmp/
+
+# Raw downloaded zip and duplicate extracted csv (canonical raw CSV kept as student_dropout_raw.csv)
+data/raw/*.zip
+data/raw/data.csv
+
+# Staging models
+models/staging/
+
+# Pytest cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit secrets
+.streamlit/secrets.toml

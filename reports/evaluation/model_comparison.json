@@ -1,0 +1,109 @@
+{
+  "models": [
+    {
+      "model_name": "logistic_regression",
+      "display_name": "Logistic Regression",
+      "mlflow_run_id": "fd989ba5adc84acfbaddfa1f8762ba11",
+      "cv_f1_macro_mean": 0.7197,
+      "cv_f1_macro_std": 0.0187,
+      "val_accuracy": 0.7349,
+      "val_precision_macro": 0.6992,
+      "val_recall_macro": 0.7121,
+      "val_f1_macro": 0.6984,
+      "val_f1_weighted": 0.7469,
+      "val_roc_auc_ovr_macro": 0.889,
+      "val_roc_auc_ovr_weighted": 0.9074,
+      "best_params": {
+        "class_weight": "balanced",
+        "C": 0.25
+      }
+    },
+    {
+      "model_name": "decision_tree",
+      "display_name": "Decision Tree",
+      "mlflow_run_id": "7fe6a34f7775497e925331508cc2fd9b",
+      "cv_f1_macro_mean": 0.6828,
+      "cv_f1_macro_std": 0.0224,
+      "val_accuracy": 0.7681,
+      "val_precision_macro": 0.7148,
+      "val_recall_macro": 0.6964,
+      "val_f1_macro": 0.7034,
+      "val_f1_weighted": 0.7618,
+      "val_roc_auc_ovr_macro": 0.8528,
+      "val_roc_auc_ovr_weighted": 0.8764,
+      "best_params": {
+        "min_samples_split": 10,
+        "min_samples_leaf": 1,
+        "max_depth": 7,
+        "criterion": "entropy",
+        "class_weight": null
+      }
+    },
+    {
+      "model_name": "random_forest",
+      "display_name": "Random Forest",
+      "mlflow_run_id": "44586ffa69fe413788f2dc626e879196",
+      "cv_f1_macro_mean": 0.7209,
+      "cv_f1_macro_std": 0.0252,
+      "val_accuracy": 0.759,
+      "val_precision_macro": 0.7165,
+      "val_recall_macro": 0.7246,
+      "val_f1_macro": 0.7169,
+      "val_f1_weighted": 0.7665,
+      "val_roc_auc_ovr_macro": 0.8971,
+      "val_roc_auc_ovr_weighted": 0.9122,
+      "best_params": {
+        "n_estimators": 300,
+        "min_samples_split": 5,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt",
+        "max_depth": 12,
+        "class_weight": "balanced"
+      }
+    },
+    {
+      "model_name": "xgboost",
+      "display_name": "XGBoost",
+      "mlflow_run_id": "7429e9773f904246b2f127dec5da6270",
+      "cv_f1_macro_mean": 0.7212,
+      "cv_f1_macro_std": 0.0175,
+      "val_accuracy": 0.7651,
+      "val_precision_macro": 0.7034,
+      "val_recall_macro": 0.6864,
+      "val_f1_macro": 0.6919,
+      "val_f1_weighted": 0.7565,
+      "val_roc_auc_ovr_macro": 0.8973,
+      "val_roc_auc_ovr_weighted": 0.9135,
+      "best_params": {
+        "subsample": 1.0,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.1,
+        "n_estimators": 250,
+        "min_child_weight": 1,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.8
+      }
+    },
+    {
+      "model_name": "svm",
+      "display_name": "Support Vector Machine",
+      "mlflow_run_id": "a68334ea38e042d583c0a129bae06abe",
+      "cv_f1_macro_mean": 0.727,
+      "cv_f1_macro_std": 0.0207,
+      "val_accuracy": 0.7425,
+      "val_precision_macro": 0.6931,
+      "val_recall_macro": 0.6993,
+      "val_f1_macro": 0.6933,
+      "val_f1_weighted": 0.7507,
+      "val_roc_auc_ovr_macro": 0.8814,
+      "val_roc_auc_ovr_weighted": 0.8999,
+      "best_params": {
+        "kernel": "rbf",
+        "gamma": 0.03,
+        "class_weight": "balanced",
+        "C": 2.0
+      }
+    }
+  ]
+}

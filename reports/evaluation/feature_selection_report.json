@@ -1,0 +1,9 @@
+{
+  "original_feature_count": 144,
+  "candidate_selected_count": 54,
+  "val_f1_macro_all_features": 0.7221,
+  "val_f1_macro_selected_features": 0.7169,
+  "used_feature_selection": false,
+  "final_feature_count": 144,
+  "selection_method": "All preprocessed features retained"
+}

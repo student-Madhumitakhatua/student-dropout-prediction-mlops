@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.gitignore
+.pytest_cache/
+.vscode/
+.idea/
+mlruns/
+logs/*.log
+logs/*.jsonl
+models/staging/
+data/raw/*.zip
+notebooks/.ipynb_checkpoints/
+.dvc/

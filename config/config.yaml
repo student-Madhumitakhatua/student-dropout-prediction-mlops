@@ -1,0 +1,104 @@
+project:
+  name: "Student Dropout Prediction and Academic Success Monitoring System"
+  version: "1.0.0"
+  author: "MLOps Capstone Project"
+  description: "End-to-end ML and MLOps system predicting student Dropout, Enrolled, and Graduate outcomes using the UCI dataset #697."
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  external_dir: "data/external"
+  raw_zip: "data/raw/uci_dataset_697.zip"
+  raw_csv: "data/raw/student_dropout_raw.csv"
+  cleaned_csv: "data/processed/student_dropout_cleaned.csv"
+  train_csv: "data/processed/train.csv"
+  val_csv: "data/processed/val.csv"
+  test_csv: "data/processed/test.csv"
+  reference_csv: "data/processed/reference_data.csv"
+  models_dir: "models"
+  best_model_dir: "models/best_model"
+  staging_dir: "models/staging"
+  preprocessor_path: "models/best_model/preprocessor.joblib"
+  model_path: "models/best_model/model.joblib"
+  feature_selector_path: "models/best_model/feature_selector.joblib"
+  label_encoder_path: "models/best_model/label_encoder.joblib"
+  model_metadata_path: "models/best_model/metadata.json"
+  reports_dir: "reports"
+  eda_dir: "reports/eda"
+  eval_dir: "reports/evaluation"
+  monitoring_dir: "reports/monitoring"
+  logs_dir: "logs"
+  predictions_log: "logs/predictions_log.jsonl"
+  feedback_log: "logs/feedback_log.jsonl"
+  mlruns_dir: "mlruns"
+
+dataset:
+  name: "Predict Students' Dropout and Academic Success"
+  uci_id: 697
+  url: "https://archive.ics.uci.edu/static/public/697/predict+students+dropout+and+academic+success.zip"
+  source_page: "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success"
+  separator: ";"
+  target_col: "Target"
+  classes:
+    - "Dropout"
+    - "Enrolled"
+    - "Graduate"
+  expected_min_rows: 4000
+  expected_min_cols: 36
+
+preprocessing:
+  test_size: 0.15
+  val_size: 0.15
+  random_state: 42
+  scale_numeric: true
+  drop_duplicates: true
+  add_engineered_features: true
+
+training:
+  random_state: 42
+  cv_folds: 5
+  primary_metric: "f1_macro"
+  selection_top_k_features: null
+  min_promotion_delta: 0.001
+  models:
+    - "logistic_regression"
+    - "decision_tree"
+    - "random_forest"
+    - "xgboost"
+    - "svm"
+
+mlflow:
+  tracking_uri: "sqlite:///mlruns/mlflow.db"
+  artifact_location: "mlruns/artifacts"
+  experiment_name: "student_dropout_prediction"
+  registered_model_name: "StudentDropoutClassifier"
+
+pipeline:
+  retrain_interval_hours: 24
+  retrain_cron_day: "sun"
+  retrain_cron_hour: 2
+  retrain_cron_minute: 0
+  min_accuracy_gate: 0.70
+  min_f1_macro_gate: 0.65
+
+monitoring:
+  min_samples_for_drift: 10
+  drift_share_threshold: 0.3
+  recent_window: 500
+  report_html: "reports/monitoring/evidently_drift_report.html"
+  report_json: "reports/monitoring/evidently_drift_summary.json"
+  performance_report_html: "reports/monitoring/evidently_performance_report.html"
+  performance_report_json: "reports/monitoring/evidently_performance_summary.json"
+
+api:
+  title: "Student Dropout Prediction API"
+  host: "0.0.0.0"
+  port: 8000
+  reload: false
+  cors_origins:
+    - "*"
+
+dashboard:
+  title: "Student Dropout & Academic Success Monitoring"
+  api_url: "http://localhost:8000"
+  port: 8501

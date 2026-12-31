@@ -1,0 +1,359 @@
+{
+  "model_name": "random_forest",
+  "display_name": "Random Forest",
+  "model_version": "1",
+  "trained_at_utc": "2026-12-31T16:51:27.921140+00:00",
+  "mlflow_run_id": "44586ffa69fe413788f2dc626e879196",
+  "mlflow_registered_name": "StudentDropoutClassifier",
+  "classes": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "primary_metric": "f1_macro",
+  "cv_folds": 5,
+  "cv_f1_macro_mean": 0.7209,
+  "cv_f1_macro_std": 0.0252,
+  "best_params": {
+    "n_estimators": 300,
+    "min_samples_split": 5,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt",
+    "max_depth": 12,
+    "class_weight": "balanced"
+  },
+  "feature_selection": {
+    "original_feature_count": 144,
+    "candidate_selected_count": 54,
+    "val_f1_macro_all_features": 0.7221,
+    "val_f1_macro_selected_features": 0.7169,
+    "used_feature_selection": false,
+    "final_feature_count": 144,
+    "selection_method": "All preprocessed features retained"
+  },
+  "selected_feature_names": [
+    "num__Application order",
+    "num__Previous qualification (grade)",
+    "num__Admission grade",
+    "num__Age at enrollment",
+    "num__Curricular units 1st sem (credited)",
+    "num__Curricular units 1st sem (enrolled)",
+    "num__Curricular units 1st sem (evaluations)",
+    "num__Curricular units 1st sem (approved)",
+    "num__Curricular units 1st sem (grade)",
+    "num__Curricular units 1st sem (without evaluations)",
+    "num__Curricular units 2nd sem (credited)",
+    "num__Curricular units 2nd sem (enrolled)",
+    "num__Curricular units 2nd sem (evaluations)",
+    "num__Curricular units 2nd sem (approved)",
+    "num__Curricular units 2nd sem (grade)",
+    "num__Curricular units 2nd sem (without evaluations)",
+    "num__Unemployment rate",
+    "num__Inflation rate",
+    "num__GDP",
+    "num__sem1_approval_rate",
+    "num__sem2_approval_rate",
+    "num__total_approved",
+    "num__total_enrolled",
+    "num__total_evaluations",
+    "num__overall_approval_rate",
+    "num__grade_mean",
+    "num__grade_trend",
+    "num__approval_trend",
+    "num__sem1_eval_efficiency",
+    "num__sem2_eval_efficiency",
+    "num__total_without_eval",
+    "num__financial_risk_score",
+    "num__unfunded_debtor_flag",
+    "num__admission_vs_prev_grade_diff",
+    "cat__Marital status_1",
+    "cat__Marital status_2",
+    "cat__Marital status_4",
+    "cat__Marital status_5",
+    "cat__Marital status_infrequent_sklearn",
+    "cat__Application mode_1",
+    "cat__Application mode_5",
+    "cat__Application mode_7",
+    "cat__Application mode_15",
+    "cat__Application mode_16",
+    "cat__Application mode_17",
+    "cat__Application mode_18",
+    "cat__Application mode_39",
+    "cat__Application mode_42",
+    "cat__Application mode_43",
+    "cat__Application mode_44",
+    "cat__Application mode_51",
+    "cat__Application mode_53",
+    "cat__Application mode_infrequent_sklearn",
+    "cat__Course_171",
+    "cat__Course_8014",
+    "cat__Course_9003",
+    "cat__Course_9070",
+    "cat__Course_9085",
+    "cat__Course_9119",
+    "cat__Course_9130",
+    "cat__Course_9147",
+    "cat__Course_9238",
+    "cat__Course_9254",
+    "cat__Course_9500",
+    "cat__Course_9556",
+    "cat__Course_9670",
+    "cat__Course_9773",
+    "cat__Course_9853",
+    "cat__Course_9991",
+    "cat__Course_infrequent_sklearn",
+    "cat__Previous qualification_1",
+    "cat__Previous qualification_2",
+    "cat__Previous qualification_3",
+    "cat__Previous qualification_6",
+    "cat__Previous qualification_12",
+    "cat__Previous qualification_19",
+    "cat__Previous qualification_39",
+    "cat__Previous qualification_40",
+    "cat__Previous qualification_42",
+    "cat__Previous qualification_infrequent_sklearn",
+    "cat__Nacionality_1",
+    "cat__Nacionality_6",
+    "cat__Nacionality_26",
+    "cat__Nacionality_41",
+    "cat__Nacionality_infrequent_sklearn",
+    "cat__Mother's qualification_1",
+    "cat__Mother's qualification_2",
+    "cat__Mother's qualification_3",
+    "cat__Mother's qualification_4",
+    "cat__Mother's qualification_5",
+    "cat__Mother's qualification_12",
+    "cat__Mother's qualification_19",
+    "cat__Mother's qualification_34",
+    "cat__Mother's qualification_37",
+    "cat__Mother's qualification_38",
+    "cat__Mother's qualification_infrequent_sklearn",
+    "cat__Father's qualification_1",
+    "cat__Father's qualification_2",
+    "cat__Father's qualification_3",
+    "cat__Father's qualification_4",
+    "cat__Father's qualification_5",
+    "cat__Father's qualification_12",
+    "cat__Father's qualification_19",
+    "cat__Father's qualification_34",
+    "cat__Father's qualification_37",
+    "cat__Father's qualification_38",
+    "cat__Father's qualification_39",
+    "cat__Father's qualification_infrequent_sklearn",
+    "cat__Mother's occupation_0",
+    "cat__Mother's occupation_1",
+    "cat__Mother's occupation_2",
+    "cat__Mother's occupation_3",
+    "cat__Mother's occupation_4",
+    "cat__Mother's occupation_5",
+    "cat__Mother's occupation_6",
+    "cat__Mother's occupation_7",
+    "cat__Mother's occupation_8",
+    "cat__Mother's occupation_9",
+    "cat__Mother's occupation_90",
+    "cat__Mother's occupation_99",
+    "cat__Mother's occupation_191",
+    "cat__Mother's occupation_infrequent_sklearn",
+    "cat__Father's occupation_0",
+    "cat__Father's occupation_1",
+    "cat__Father's occupation_2",
+    "cat__Father's occupation_3",
+    "cat__Father's occupation_4",
+    "cat__Father's occupation_5",
+    "cat__Father's occupation_6",
+    "cat__Father's occupation_7",
+    "cat__Father's occupation_8",
+    "cat__Father's occupation_9",
+    "cat__Father's occupation_10",
+    "cat__Father's occupation_90",
+    "cat__Father's occupation_99",
+    "cat__Father's occupation_infrequent_sklearn",
+    "bin__Daytime/evening attendance",
+    "bin__Displaced",
+    "bin__Educational special needs",
+    "bin__Debtor",
+    "bin__Tuition fees up to date",
+    "bin__Gender",
+    "bin__Scholarship holder",
+    "bin__International"
+  ],
+  "validation_metrics": {
+    "accuracy": 0.7590361445783133,
+    "precision_macro": 0.7165279165279165,
+    "recall_macro": 0.7246033488908884,
+    "f1_macro": 0.7169263972382437,
+    "precision_weighted": 0.7786846687449098,
+    "recall_weighted": 0.7590361445783133,
+    "f1_weighted": 0.7665015712313893,
+    "roc_auc_ovr_macro": 0.8971193783737038,
+    "roc_auc_ovr_weighted": 0.912224845685088,
+    "per_class": {
+      "Dropout": {
+        "precision": 0.8154,
+        "recall": 0.7465,
+        "f1_score": 0.7794,
+        "support": 213
+      },
+      "Enrolled": {
+        "precision": 0.4675,
+        "recall": 0.605,
+        "f1_score": 0.5275,
+        "support": 119
+      },
+      "Graduate": {
+        "precision": 0.8667,
+        "recall": 0.8223,
+        "f1_score": 0.8439,
+        "support": 332
+      }
+    },
+    "confusion_matrix": [
+      [
+        159,
+        35,
+        19
+      ],
+      [
+        24,
+        72,
+        23
+      ],
+      [
+        12,
+        47,
+        273
+      ]
+    ]
+  },
+  "test_metrics": {
+    "accuracy": 0.7409638554216867,
+    "precision_macro": 0.7073019061969338,
+    "recall_macro": 0.7123371776449705,
+    "f1_macro": 0.7013497530992092,
+    "precision_weighted": 0.7759422565053932,
+    "recall_weighted": 0.7409638554216867,
+    "f1_weighted": 0.752809952645972,
+    "roc_auc_ovr_macro": 0.8939587999318199,
+    "roc_auc_ovr_weighted": 0.9109932772418315,
+    "per_class": {
+      "Dropout": {
+        "precision": 0.8232,
+        "recall": 0.6995,
+        "f1_score": 0.7563,
+        "support": 213
+      },
+      "Enrolled": {
+        "precision": 0.4286,
+        "recall": 0.6303,
+        "f1_score": 0.5102,
+        "support": 119
+      },
+      "Graduate": {
+        "precision": 0.8701,
+        "recall": 0.8072,
+        "f1_score": 0.8375,
+        "support": 332
+      }
+    },
+    "confusion_matrix": [
+      [
+        149,
+        47,
+        17
+      ],
+      [
+        21,
+        75,
+        23
+      ],
+      [
+        11,
+        53,
+        268
+      ]
+    ]
+  },
+  "selection_rationale": "Selected Model: Random Forest (random_forest) Selection Criterion: Highest validation macro F1-score (chosen because the target has class imbalance: Graduate 49.9%, Dropout 32.1%, Enrolled 17.9%). Validation Performance: F1-Macro = 0.7169, Accuracy = 0.7590, F1-Weighted = 0.7665, ROC-AUC (OvR Macro) = 0.8971, 5-Fold CV F1-Macro = 0.7209 +/- 0.0252. Comparison vs Runner-Up (Decision Tree): +0.0135 validation F1-Macro (0.7034 vs 0.7169). Feature Selection: All preprocessed features retained (144 / 144 features).",
+  "top_features": [
+    {
+      "feature": "num__overall_approval_rate",
+      "importance": 0.07527078099261726
+    },
+    {
+      "feature": "num__sem2_eval_efficiency",
+      "importance": 0.06740702397452135
+    },
+    {
+      "feature": "num__sem2_approval_rate",
+      "importance": 0.0666741148073593
+    },
+    {
+      "feature": "num__total_approved",
+      "importance": 0.05092768145555469
+    },
+    {
+      "feature": "num__sem1_eval_efficiency",
+      "importance": 0.048697117141507915
+    },
+    {
+      "feature": "num__Curricular units 2nd sem (approved)",
+      "importance": 0.04830139235026953
+    },
+    {
+      "feature": "num__grade_mean",
+      "importance": 0.03927005137279153
+    },
+    {
+      "feature": "num__Curricular units 2nd sem (grade)",
+      "importance": 0.038316733447251866
+    },
+    {
+      "feature": "num__sem1_approval_rate",
+      "importance": 0.03720644861668539
+    },
+    {
+      "feature": "bin__Tuition fees up to date",
+      "importance": 0.027652851096222838
+    },
+    {
+      "feature": "num__Curricular units 1st sem (approved)",
+      "importance": 0.023453965550023943
+    },
+    {
+      "feature": "num__Curricular units 1st sem (grade)",
+      "importance": 0.02333023422589508
+    },
+    {
+      "feature": "num__approval_trend",
+      "importance": 0.021845507542726947
+    },
+    {
+      "feature": "num__Age at enrollment",
+      "importance": 0.021746835094498044
+    },
+    {
+      "feature": "num__total_evaluations",
+      "importance": 0.019702582480354898
+    },
+    {
+      "feature": "num__grade_trend",
+      "importance": 0.019166251697427934
+    },
+    {
+      "feature": "num__financial_risk_score",
+      "importance": 0.018577955469456717
+    },
+    {
+      "feature": "num__Admission grade",
+      "importance": 0.01840610485612709
+    },
+    {
+      "feature": "num__admission_vs_prev_grade_diff",
+      "importance": 0.017983368489637733
+    },
+    {
+      "feature": "num__Curricular units 2nd sem (evaluations)",
+      "importance": 0.017834023509359413
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+stages:
+  ingest:
+    cmd: python -m src.data.ingestion
+    deps:
+      - src/data/ingestion.py
+      - config/config.yaml
+    outs:
+      - data/processed/student_dropout_cleaned.csv
+    metrics:
+      - reports/evaluation/ingestion_report.json:
+          cache: false
+
+  preprocess:
+    cmd: python -m src.data.preprocessing
+    deps:
+      - src/data/preprocessing.py
+      - src/features/feature_engineering.py
+      - data/processed/student_dropout_cleaned.csv
+      - config/config.yaml
+    outs:
+      - data/processed/train.csv
+      - data/processed/val.csv
+      - data/processed/test.csv
+      - data/processed/reference_data.csv
+    metrics:
+      - reports/evaluation/preprocessing_summary.json:
+          cache: false
+
+  eda:
+    cmd: python -m src.data.eda
+    deps:
+      - src/data/eda.py
+      - src/features/feature_engineering.py
+      - data/processed/student_dropout_cleaned.csv
+    outs:
+      - reports/eda/
+    metrics:
+      - reports/eda/eda_summary.json:
+          cache: false
+
+  train:
+    cmd: python -m src.models.train
+    deps:
+      - src/models/train.py
+      - src/models/evaluate.py
+      - src/data/preprocessing.py
+      - src/features/feature_engineering.py
+      - data/processed/train.csv
+      - data/processed/val.csv
+      - data/processed/test.csv
+      - config/config.yaml
+    outs:
+      - models/best_model/model.joblib
+      - models/best_model/preprocessor.joblib
+      - models/best_model/label_encoder.joblib
+      - models/best_model/metadata.json
+      - reports/evaluation/model_comparison.csv
+      - reports/evaluation/model_comparison.png
+      - reports/evaluation/best_model_confusion_matrix.png
+      - reports/evaluation/best_model_roc_curves.png
+      - reports/evaluation/feature_importance.png
+    metrics:
+      - reports/evaluation/best_model_evaluation.json:
+          cache: false

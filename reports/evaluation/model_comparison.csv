@@ -1,0 +1,6 @@
+model_name,display_name,mlflow_run_id,cv_f1_macro_mean,cv_f1_macro_std,val_accuracy,val_precision_macro,val_recall_macro,val_f1_macro,val_f1_weighted,val_roc_auc_ovr_macro,val_roc_auc_ovr_weighted
+random_forest,Random Forest,44586ffa69fe413788f2dc626e879196,0.7209,0.0252,0.759,0.7165,0.7246,0.7169,0.7665,0.8971,0.9122
+decision_tree,Decision Tree,7fe6a34f7775497e925331508cc2fd9b,0.6828,0.0224,0.7681,0.7148,0.6964,0.7034,0.7618,0.8528,0.8764
+logistic_regression,Logistic Regression,fd989ba5adc84acfbaddfa1f8762ba11,0.7197,0.0187,0.7349,0.6992,0.7121,0.6984,0.7469,0.889,0.9074
+svm,Support Vector Machine,a68334ea38e042d583c0a129bae06abe,0.727,0.0207,0.7425,0.6931,0.6993,0.6933,0.7507,0.8814,0.8999
+xgboost,XGBoost,7429e9773f904246b2f127dec5da6270,0.7212,0.0175,0.7651,0.7034,0.6864,0.6919,0.7565,0.8973,0.9135

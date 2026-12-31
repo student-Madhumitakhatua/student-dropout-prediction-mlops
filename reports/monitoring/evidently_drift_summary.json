@@ -1,0 +1,144 @@
+{
+  "generated_at_utc": "2026-12-31T16:49:30.999983+00:00",
+  "status": "ok",
+  "is_live_production_data": false,
+  "data_source": "explicit_validation_csv:test.csv",
+  "reference_samples": 3096,
+  "current_samples": 664,
+  "drift_results": {
+    "evidently_api": "v0.7+",
+    "n_features_analyzed": 36,
+    "n_drifted_features": 0,
+    "drift_share": 0.0,
+    "drifted_features": [],
+    "dataset_drift_detected": false,
+    "html_report_path": "C:\\Users\\madhu\\OneDrive\\Desktop\\6 month internship program\\ML-18 End_to_End_ML_Capstone_Project\\Student_Dropout_Prediction_MLOps\\reports\\monitoring\\evidently_drift_report.html"
+  },
+  "prediction_distribution": {},
+  "feature_distribution_shifts": [
+    {
+      "feature": "Debtor",
+      "ref_mean": 0.109,
+      "ref_std": 0.311,
+      "curr_mean": 0.134,
+      "curr_std": 0.341,
+      "mean_shift_z": 0.082
+    },
+    {
+      "feature": "Previous qualification (grade)",
+      "ref_mean": 132.808,
+      "ref_std": 13.35,
+      "curr_mean": 131.795,
+      "curr_std": 13.012,
+      "mean_shift_z": 0.076
+    },
+    {
+      "feature": "Scholarship holder",
+      "ref_mean": 0.251,
+      "ref_std": 0.434,
+      "curr_mean": 0.236,
+      "curr_std": 0.425,
+      "mean_shift_z": 0.033
+    },
+    {
+      "feature": "Curricular units 2nd sem (enrolled)",
+      "ref_mean": 6.225,
+      "ref_std": 2.205,
+      "curr_mean": 6.294,
+      "curr_std": 2.093,
+      "mean_shift_z": 0.031
+    },
+    {
+      "feature": "Curricular units 1st sem (grade)",
+      "ref_mean": 10.64,
+      "ref_std": 4.865,
+      "curr_mean": 10.787,
+      "curr_std": 4.613,
+      "mean_shift_z": 0.03
+    },
+    {
+      "feature": "GDP",
+      "ref_mean": 0.012,
+      "ref_std": 2.282,
+      "curr_mean": -0.038,
+      "curr_std": 2.219,
+      "mean_shift_z": 0.022
+    },
+    {
+      "feature": "Age at enrollment",
+      "ref_mean": 23.309,
+      "ref_std": 7.679,
+      "curr_mean": 23.152,
+      "curr_std": 7.211,
+      "mean_shift_z": 0.02
+    },
+    {
+      "feature": "Unemployment rate",
+      "ref_mean": 11.583,
+      "ref_std": 2.658,
+      "curr_mean": 11.533,
+      "curr_std": 2.681,
+      "mean_shift_z": 0.019
+    },
+    {
+      "feature": "Inflation rate",
+      "ref_mean": 1.232,
+      "ref_std": 1.378,
+      "curr_mean": 1.255,
+      "curr_std": 1.38,
+      "mean_shift_z": 0.016
+    },
+    {
+      "feature": "Admission grade",
+      "ref_mean": 127.0,
+      "ref_std": 14.753,
+      "curr_mean": 127.185,
+      "curr_std": 14.194,
+      "mean_shift_z": 0.013
+    },
+    {
+      "feature": "Curricular units 1st sem (enrolled)",
+      "ref_mean": 6.272,
+      "ref_std": 2.471,
+      "curr_mean": 6.303,
+      "curr_std": 2.393,
+      "mean_shift_z": 0.013
+    },
+    {
+      "feature": "Tuition fees up to date",
+      "ref_mean": 0.881,
+      "ref_std": 0.324,
+      "curr_mean": 0.878,
+      "curr_std": 0.328,
+      "mean_shift_z": 0.01
+    },
+    {
+      "feature": "Curricular units 2nd sem (grade)",
+      "ref_mean": 10.249,
+      "ref_std": 5.2,
+      "curr_mean": 10.301,
+      "curr_std": 5.121,
+      "mean_shift_z": 0.01
+    },
+    {
+      "feature": "Curricular units 2nd sem (approved)",
+      "ref_mean": 4.451,
+      "ref_std": 3.014,
+      "curr_mean": 4.437,
+      "curr_std": 2.985,
+      "mean_shift_z": 0.005
+    },
+    {
+      "feature": "Curricular units 1st sem (approved)",
+      "ref_mean": 4.713,
+      "ref_std": 3.099,
+      "curr_mean": 4.702,
+      "curr_std": 3.061,
+      "mean_shift_z": 0.004
+    }
+  ],
+  "live_performance": {
+    "status": "no_actual_labels_yet",
+    "message": "Actual student outcome labels have not been logged via feedback yet."
+  }
+}

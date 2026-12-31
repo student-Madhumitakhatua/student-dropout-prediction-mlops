@@ -1,0 +1,27 @@
+{
+  "timestamp_utc": "2026-12-31T16:38:22.144823+00:00",
+  "dataset_name": "Predict Students' Dropout and Academic Success",
+  "uci_id": 697,
+  "source_page": "https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success",
+  "raw_csv_path": "C:\\Users\\madhu\\OneDrive\\Desktop\\6 month internship program\\ML-18 End_to_End_ML_Capstone_Project\\Student_Dropout_Prediction_MLOps\\data\\raw\\student_dropout_raw.csv",
+  "cleaned_csv_path": "C:\\Users\\madhu\\OneDrive\\Desktop\\6 month internship program\\ML-18 End_to_End_ML_Capstone_Project\\Student_Dropout_Prediction_MLOps\\data\\processed\\student_dropout_cleaned.csv",
+  "validation": {
+    "valid": true,
+    "rows": 4424,
+    "columns": 37,
+    "missing_values_total": 0,
+    "duplicates_total": 0,
+    "target_distribution": {
+      "Graduate": 2209,
+      "Dropout": 1421,
+      "Enrolled": 794
+    }
+  },
+  "cleaning": {
+    "initial_rows": 4424,
+    "final_rows": 4424,
+    "missing_target_dropped": 0,
+    "imputed_feature_counts": {},
+    "duplicates_removed": 0
+  }
+}

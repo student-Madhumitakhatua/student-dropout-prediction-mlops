@@ -1,0 +1,28 @@
+{
+  "train_rows": 3096,
+  "val_rows": 664,
+  "test_rows": 664,
+  "raw_feature_count": 36,
+  "transformed_feature_count": 144,
+  "engineered_features_enabled": true,
+  "classes": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "train_class_distribution": {
+    "Graduate": 1545,
+    "Dropout": 995,
+    "Enrolled": 556
+  },
+  "val_class_distribution": {
+    "Graduate": 332,
+    "Dropout": 213,
+    "Enrolled": 119
+  },
+  "test_class_distribution": {
+    "Graduate": 332,
+    "Dropout": 213,
+    "Enrolled": 119
+  }
+}

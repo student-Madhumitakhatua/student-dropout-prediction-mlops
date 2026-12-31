@@ -1,0 +1,50 @@
+{
+  "rows": 4424,
+  "columns": 37,
+  "missing_values": 0,
+  "duplicates": 0,
+  "class_counts": {
+    "Dropout": 1421,
+    "Enrolled": 794,
+    "Graduate": 2209
+  },
+  "class_percentages": {
+    "Dropout": 32.12,
+    "Enrolled": 17.95,
+    "Graduate": 49.93
+  },
+  "dropout_rate_when_tuition_unpaid_pct": 86.55,
+  "dropout_rate_when_tuition_paid_pct": 24.74,
+  "mean_age_by_target": {
+    "Dropout": 26.07,
+    "Enrolled": 22.37,
+    "Graduate": 21.78
+  },
+  "mean_2nd_sem_approved_by_target": {
+    "Dropout": 1.94,
+    "Enrolled": 4.06,
+    "Graduate": 6.18
+  },
+  "top_correlations_with_ordinal_outcome": {
+    "overall_approval_rate": 0.6863,
+    "Curricular units 2nd sem (approved)": 0.6242,
+    "Curricular units 2nd sem (grade)": 0.5668,
+    "grade_mean": 0.5504,
+    "Curricular units 1st sem (approved)": 0.5291,
+    "Curricular units 1st sem (grade)": 0.4852,
+    "Tuition fees up to date": 0.4098,
+    "financial_risk_score": -0.3888,
+    "Scholarship holder": 0.2976,
+    "Age at enrollment": -0.2434
+  },
+  "figures_generated": [
+    "01_target_distribution.png",
+    "02_academic_performance_by_target.png",
+    "03_financial_factors_by_target.png",
+    "04_demographics_by_target.png",
+    "05_course_dropout_rates.png",
+    "06_macroeconomic_indicators.png",
+    "07_correlation_heatmap.png",
+    "08_engineered_features_distribution.png"
+  ]
+}
