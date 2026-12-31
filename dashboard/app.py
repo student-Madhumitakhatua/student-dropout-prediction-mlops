@@ -35,7 +35,16 @@ st.set_page_config(
 )
 
 CONFIG = load_config()
-API_URL = os.getenv("API_URL", CONFIG["dashboard"].get("api_url", "http://localhost:8000")).rstrip("/")
+_SECRET_API_URL = None
+try:
+    _SECRET_API_URL = st.secrets.get("API_URL")
+except Exception:
+    _SECRET_API_URL = None
+API_URL = (
+    os.getenv("API_URL")
+    or _SECRET_API_URL
+    or CONFIG["dashboard"].get("api_url", "http://localhost:8000")
+).rstrip("/")
 EVAL_DIR = get_path(CONFIG, "eval_dir")
 EDA_DIR = get_path(CONFIG, "eda_dir")
 MON_DIR = get_path(CONFIG, "monitoring_dir")
