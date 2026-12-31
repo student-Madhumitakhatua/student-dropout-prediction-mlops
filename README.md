@@ -357,11 +357,20 @@ Tests cover:
 
 ---
 
+## 🌐 Live Deployment
+
+- **Live FastAPI API**: https://student-dropout-prediction-api-aiaw.onrender.com
+- **Swagger UI (Interactive Docs)**: https://student-dropout-prediction-api-aiaw.onrender.com/docs
+- **Health Check**: https://student-dropout-prediction-api-aiaw.onrender.com/health
+- **Model Info**: https://student-dropout-prediction-api-aiaw.onrender.com/model-info
+- **Streamlit Dashboard**: Deploy `dashboard/app.py` on [Streamlit Community Cloud](https://share.streamlit.io/deploy) with secret `API_URL = "https://student-dropout-prediction-api-aiaw.onrender.com"`.
+
+---
+
 ## ☁️ Public Cloud Deployment Notes
 
-No deployment URL is hardcoded here because cloud deployment has not been executed from this local machine. To deploy publicly:
-- **FastAPI API**: Deploy the `Dockerfile` directly to **Render**, **Railway**, **Fly.io**, or **Google Cloud Run** (exposes port `8000`, `/health` ready).
-- **Streamlit Dashboard**: Deploy `dashboard/app.py` to **Streamlit Community Cloud** or as a second service in **Render/Railway**, setting the environment variable `API_URL=https://<your-deployed-api-url>`.
+- **FastAPI API**: Deployed on **Render** using `render.yaml` and the lean `Dockerfile.api` (`requirements-api.txt`, port `$PORT`, health check `/health`).
+- **Streamlit Dashboard**: Deploy `dashboard/app.py` to **Streamlit Community Cloud** (or as a second service on Render/Railway), setting the environment variable or Streamlit Secret `API_URL=https://student-dropout-prediction-api-aiaw.onrender.com`.
 
 ---
 
