@@ -367,4 +367,7 @@ No deployment URL is hardcoded here because cloud deployment has not been execut
 
 ## 📜 License & Attribution
 
+- **Source Code**: Licensed under the [MIT License](LICENSE).
+- **Dataset**: Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Preprocessing, header whitespace normalization, and domain-specific feature engineering were applied for modeling.
+
 Dataset citation: Realinho, V., Vieira Martins, M., Machado, J., & Baptista, L. (2021). *Predict Students' Dropout and Academic Success* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5MC89.
